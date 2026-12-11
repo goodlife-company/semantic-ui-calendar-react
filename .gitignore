@@ -1,5 +1,5 @@
 node_modules
-dist
+# dist is committed: the fork is installed from git, see README.md
 calendar.bundle.js
 calendar.bundle.js.map
 # rely on yarn.lock instead
@@ -23,7 +23,6 @@ package-lock.json
 nbproject/private/
 build/
 nbbuild/
-dist/
 nbdist/
 .nb-gradle/
 
