@@ -161,6 +161,10 @@ abstract class BasePicker<P extends BasePickerProps> extends React.Component<P, 
     const key = keyboardKey.getKey(event);
     if (key === 'Enter' && this.canCalendarCatchKeyboardEvents()) {
       event.preventDefault();
+      // Without a hovered cell, the selected value would be an invalid date.
+      if (!isNumber(this.state.hoveredCellPosition)) {
+        return;
+      }
       const selectedValue = this.buildCalendarValues()[this.state.hoveredCellPosition];
       this.handleChange(null, {
         value: selectedValue,
@@ -231,7 +235,7 @@ abstract class BasePicker<P extends BasePickerProps> extends React.Component<P, 
   }
 
   /** Return a position of a value (date, year, month ...) with wich a calendar was initialized. */
-  protected abstract getInitialDatePosition(): number;
+  protected abstract getInitialDatePosition(): number | undefined;
 
   /** Creates values with wich calendar filled. */
   protected abstract buildCalendarValues(): string[];
