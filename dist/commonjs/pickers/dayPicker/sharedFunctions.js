@@ -175,6 +175,7 @@ function getInitialDatePosition(initDate, values, selectablePositions) {
     if (res) {
         return res.position;
     }
-    return selectable[0].position;
+    // When the page has no enabled cell, no cell gets the hover.
+    return selectable.length > 0 ? selectable[0].position : undefined;
 }
 exports.getInitialDatePosition = getInitialDatePosition;

@@ -1,3 +1,19 @@
+# Fork of goodlife-company
+
+This is a fork of the archived [arfedulov/semantic-ui-calendar-react](https://github.com/arfedulov/semantic-ui-calendar-react).
+It contains bug fixes on top of version 0.15.3. The changes are in `CHANGELOG.md`.
+
+Projects install this fork from git with a tag, for example `git+ssh://git@github.com/goodlife-company/semantic-ui-calendar-react.git#v0.15.4`.
+Thus `dist/` is committed.
+
+To release a change:
+
+1. Run `yarn install --frozen-lockfile --ignore-scripts`.
+2. Run `yarn build:commonjs` and `yarn build:declarations`.
+3. Increase `version` in `package.json` and add an entry to `CHANGELOG.md`.
+4. Commit `src/` and `dist/` together, then add the tag `v<version>`.
+5. In each project that uses the fork, change the tag in the dependency and run `yarn install`.
+
 :tada: Starting with version 0.8.0 it's css free.
 :warning: Uncompatible with *semantic-ui-react* version 0.83.0
 

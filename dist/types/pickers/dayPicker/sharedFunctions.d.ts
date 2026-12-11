@@ -26,5 +26,5 @@ export declare const testExport: {
     getDaysArray: typeof getDaysArray;
     getDefaultEnabledDayPositions: typeof getDefaultEnabledDayPositions;
 };
-export declare function getInitialDatePosition(initDate: string, values: string[], selectablePositions: number[]): number;
+export declare function getInitialDatePosition(initDate: string, values: string[], selectablePositions: number[]): number | undefined;
 export {};

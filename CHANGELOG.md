@@ -1,5 +1,11 @@
 # Changelog
 
+## v0.15.4 2026-12-11
+
+- fix(DateInput, DateTimeInput, DatesRangeInput): no crash when the shown month has no enabled day
+
+- fix: Enter does nothing when no cell has the hover (it selected an invalid date before)
+
 ## v0.15.0 2019-05-04
 
 - feat: add ``hideMobileKeyboard`` prop [`#143`](https://github.com/arfedulov/semantic-ui-calendar-react/pull/143)

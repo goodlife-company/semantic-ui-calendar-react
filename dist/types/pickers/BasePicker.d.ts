@@ -99,7 +99,7 @@ declare abstract class BasePicker<P extends BasePickerProps> extends React.Compo
     protected handleBlur: () => void;
     protected handleArrowKeyPress: (event: KeyboardEvent) => void;
     /** Return a position of a value (date, year, month ...) with wich a calendar was initialized. */
-    protected abstract getInitialDatePosition(): number;
+    protected abstract getInitialDatePosition(): number | undefined;
     /** Creates values with wich calendar filled. */
     protected abstract buildCalendarValues(): string[];
     /** Handles currently selected value change. */

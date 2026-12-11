@@ -66,6 +66,10 @@ var BasePicker = /** @class */ (function (_super) {
             var key = keyboard_key_1.default.getKey(event);
             if (key === 'Enter' && _this.canCalendarCatchKeyboardEvents()) {
                 event.preventDefault();
+                // Without a hovered cell, the selected value would be an invalid date.
+                if (!isNumber_1.default(_this.state.hoveredCellPosition)) {
+                    return;
+                }
                 var selectedValue = _this.buildCalendarValues()[_this.state.hoveredCellPosition];
                 _this.handleChange(null, {
                     value: selectedValue,
